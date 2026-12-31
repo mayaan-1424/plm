@@ -1,4 +1,0 @@
-body{margin:0;overflow:hidden;background:#010207;color:#fff;font:16px system-ui}canvas{position:fixed;inset:0;width:100%;height:100%}
-#hi{position:fixed;inset:18% 16px auto;text-align:center}#hi[hidden]{display:none}#hi input,#hi button{display:block;margin:10px auto;padding:12px 22px;border-radius:30px;border:0}
-#bar{position:fixed;left:50%;bottom:14px;transform:translateX(-50%);display:flex;gap:10px;padding:8px;border-radius:40px;background:rgba(10,10,18,.45);border:1px solid rgba(255,255,255,.1);backdrop-filter:blur(10px);transition:opacity .4s}
-#bar.off{opacity:0;pointer-events:none}#bar button{width:42px;height:42px;border:0;border-radius:50%;background:rgba(255,255,255,.08);cursor:pointer;padding:10px}#bar button:hover{background:rgba(255,255,255,.2)}svg{width:21px;height:21px;fill:#fff}
